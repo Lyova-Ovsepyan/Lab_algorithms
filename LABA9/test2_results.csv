@@ -1,0 +1,6 @@
+N,TotalHashes,Collisions,HasCollisions
+100,100,0,false
+1000,1000,0,false
+10000,10000,0,false
+100000,100000,0,false
+1000000,1000000,0,false
